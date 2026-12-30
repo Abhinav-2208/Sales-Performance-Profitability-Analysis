@@ -98,3 +98,25 @@ The interactive dashboard provides a consolidated view of business performance t
 - City-wise revenue distribution.
 - Business stream performance analysis.
 - Interactive slicers for dynamic reporting.
+## 9. Key Business Insights
+
+The dashboard enables management to:
+
+- Monitor overall revenue, cost and profitability performance.
+- Identify high-performing and low-performing customers.
+- Evaluate customer-wise profit contribution.
+- Track monthly revenue, cost and profitability trends.
+- Compare business performance across industries and business streams.
+- Analyse geographical revenue distribution across cities.
+- Support data-driven business decisions through interactive reporting.
+## 10. How to Use the Dashboard
+
+1. Download the Excel dashboard workbook from the `Dashboard` folder.
+2. Open the workbook using Microsoft Excel Desktop.
+3. Ensure the required source files are available at the configured file paths.
+4. Update the source data files when new data is available.
+5. Navigate to **Data → Refresh All** to update Power Query queries and the data model.
+6. Use dashboard slicers to filter and analyse business performance.
+7. Explore KPI cards, charts and trends for detailed analysis.
+
+**Note:** Dashboard refresh requires compatible source files and valid file paths. Excel Desktop is recommended for full Power Query, Power Pivot, DAX and slicer functionality.
